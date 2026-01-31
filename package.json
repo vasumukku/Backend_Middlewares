@@ -1,0 +1,16 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "express server creation",
+  "main": "index.js",
+  "scripts": {
+     "start": "node Routing.js",
+  "dev": "nodemon Routing.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "vasu mukku",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
